@@ -1,5 +1,5 @@
 # 💫 About Me:
- I'm currently working on P2P Technology.<br> I'm looking to collaborate on P2P Share.<br> I'm currently learning Mesh Networks and Peering.<br> Ask me about anything new in Wireless transfer tech<br> Fun fact is Nothing! 😳 😅
+ I'm currently working on P2P Technology.<br><br> I'm currently learning Mesh Networks and Peering.<br> Ask me about anything new in Wireless transfer tech<br> Fun fact is Nothing! 😳 😅
 
 
 ## 🌐 Socials:
